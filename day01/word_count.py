@@ -1,5 +1,6 @@
 import sys
 import string
+from collections import Counter
 
 if len(sys.argv) < 2:
     print("Usage: py word_count.py <file>")
@@ -16,12 +17,8 @@ for p in string.punctuation:
 
 words = text.split()
 
-counts = {}
-for word in words:
-    counts[word] = counts.get(word, 0) + 1
-
-top = sorted(counts.items(), key=lambda item: item[1], reverse=True)
+counts = Counter(words)
 
 print("Total words:", len(words))
-for word, count in top[:10]:
+for word, count in counts.most_common(10):
     print(word, count)
