@@ -1,0 +1,1 @@
+Python is a simple language. Python is easy to read, and Python is easy to write. Many people learn Python first because the code looks like plain English. With Python you can build websites, scripts, and APIs. Learning Python every day makes you better every day.
