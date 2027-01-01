@@ -1,4 +1,12 @@
-nums = [1, 2, 3, 4, 5, 6]
+def make_counter():
+    count = 0
+    def increment():
+        nonlocal count
+        count += 1
+        return count
+    return increment
 
-print(list(map(lambda n: n * 2, nums)))
-print(list(filter(lambda n: n % 2 == 0, nums)))
+counter = make_counter()
+print(counter())
+print(counter())
+print(counter())
